@@ -43,6 +43,9 @@ pytest = "*"
 
 [feature.sim-base.dependencies]
 pyzmq = ">=27.1.0,<28"
+# xrt (nbs-sim[xrt]) requires pyopencl, which has no PyPI wheel for every
+# release; take the conda-forge build so the image never compiles it.
+pyopencl = "*"
 
 [feature.sim.pypi-dependencies]
 nbs-sim = { version = ">=0.3.0", extras = ["xrt", "camera"] }
