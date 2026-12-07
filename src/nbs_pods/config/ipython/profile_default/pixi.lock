@@ -1259,6 +1259,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/zict-3.0.0-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-3.23.0-pyhd8ed1ab_0.conda
       - pypi: git+https://github.com/nsls-ii-sst/sst-base?rev=v0.2.4#84ae00a022bfef7e137af9616eb8ae71598d71c0
+      - pypi: https://files.pythonhosted.org/packages/1e/f3/910ccbf07f55bc11cd81e59f812f313e72859510e086e4a6056a578fce4c/nbs_bl-0.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/67/d8/8af47ecca80c365d5ffcdce6fae78ec71921052189c1486ba9dbac7a36f4/pvxslibs-1.3.2-cp312-cp312-manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/69/76/37c0ccd5ab968a6a438f9c623aeecc84c202ab2fabc6a8fd927580c15b5a/QtPy-2.4.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/97/d2/3cb0980a6a4a2581facc4d47b2e7d99912a1f7065407f007f27419e19979/qtconsole-5.7.0-py3-none-any.whl
@@ -1266,7 +1267,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/a7/aa/a1ef22fd3450c91f037ebd2a601a9955d693479d2fedf191cac309fe3b28/nbs_core-0.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/bb/11/417fbc5cd4230b6a511aa46988c9f69bc72b857feb9665392c88e858d86a/nbs_gui-0.1.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c7/18/c86eb8e0202e32dd3df50d43d7ff9854f8e0603945ff398974c1d91ac1ef/tomli_w-1.2.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/c8/0f/330d5438183bfe070751ae1a9408674cad1d49cddddc343a83c0864af33b/nbs_bl-0.3.3-py3-none-any.whl
   qs:
     channels:
     - url: https://conda.anaconda.org/conda-forge/
@@ -1895,9 +1895,9 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/zict-3.0.0-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-3.23.0-pyhd8ed1ab_0.conda
       - pypi: git+https://github.com/nsls-ii-sst/sst-base?rev=v0.2.4#84ae00a022bfef7e137af9616eb8ae71598d71c0
+      - pypi: https://files.pythonhosted.org/packages/1e/f3/910ccbf07f55bc11cd81e59f812f313e72859510e086e4a6056a578fce4c/nbs_bl-0.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/67/d8/8af47ecca80c365d5ffcdce6fae78ec71921052189c1486ba9dbac7a36f4/pvxslibs-1.3.2-cp312-cp312-manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/a7/aa/a1ef22fd3450c91f037ebd2a601a9955d693479d2fedf191cac309fe3b28/nbs_core-0.2.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/c8/0f/330d5438183bfe070751ae1a9408674cad1d49cddddc343a83c0864af33b/nbs_bl-0.3.3-py3-none-any.whl
   sim:
     channels:
     - url: https://conda.anaconda.org/conda-forge/
@@ -2526,11 +2526,19 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/zict-3.0.0-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-3.23.0-pyhd8ed1ab_0.conda
       - pypi: git+https://github.com/nsls-ii-sst/sst-base?rev=v0.2.4#84ae00a022bfef7e137af9616eb8ae71598d71c0
-      - pypi: https://files.pythonhosted.org/packages/3a/e6/4ad1dd469a8e5b4f5e1da7c22bc13d6de263a5a0031460363e89020d069a/nbs_sim-0.2.3-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/0a/a9/b6133777fc20be05faa88c4dbae9cc0d26d6dc1395c45770ec49b56edc4b/pyopencl-2026.1.4.tar.gz
+      - pypi: https://files.pythonhosted.org/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/1e/f3/910ccbf07f55bc11cd81e59f812f313e72859510e086e4a6056a578fce4c/nbs_bl-0.4.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/30/b8/4b282462669194b7be3befbb88c0fef2f663b43bc6ae4b8c6aa377cd323c/xrt-2.0.0.tar.gz
       - pypi: https://files.pythonhosted.org/packages/67/d8/8af47ecca80c365d5ffcdce6fae78ec71921052189c1486ba9dbac7a36f4/pvxslibs-1.3.2-cp312-cp312-manylinux2014_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/76/85/749bd22d1a68db7291c89e2ebca53f4306c3f205853cf31e9de279034c3c/sphinxcontrib_jquery-4.1-py2.py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/84/7c/48e568640d2391532d837a25cf03517d371ef0af50a7edf24b5830aab3b9/siphash24-1.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/9c/40/00d4c5774bdc7d061096cb3375422889095d893b1fe81dbe490f977eb1f7/nbs_sim-0.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a7/aa/a1ef22fd3450c91f037ebd2a601a9955d693479d2fedf191cac309fe3b28/nbs_core-0.2.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/c8/0f/330d5438183bfe070751ae1a9408674cad1d49cddddc343a83c0864af33b/nbs_bl-0.3.3-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/b6/36/853cad240ec63e21a37a512ee19c896b655ce1772d803a3dd80fccfe63fe/freetype_py-2.5.1-py3-none-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/bb/45/32a4b57ff351213094a533067db1846494db9bba5f3348b75223b94f3d22/pytools-2026.1.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/de/8b/65dccc36873290e89c0d1d3c1121f161ff28c37201e0d008cfa664d606b5/bluesky_live-0.0.8-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/de/e4/1ba6f44e491c4eece978685230dde56b14d51a0365bc1b774ddaa94d14cd/pyopengl-3.1.10-py3-none-any.whl
   viewer:
     channels:
     - url: https://conda.anaconda.org/conda-forge/
@@ -14497,7 +14505,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/pip?source=compressed-mapping
+  - pkg:pypi/pip?source=hash-mapping
   run_exports: {}
   size: 1201888
   timestamp: 1792524308470
@@ -16315,6 +16323,77 @@ packages:
   - numpy
   - ophyd
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/0a/a9/b6133777fc20be05faa88c4dbae9cc0d26d6dc1395c45770ec49b56edc4b/pyopencl-2026.1.4.tar.gz
+  name: pyopencl
+  version: 2026.1.4
+  sha256: 6cb9544a004609061e86873fe36500da6c2101042e9c7b9c3b804a29a12b98bf
+  requires_dist:
+  - importlib-resources ; python_full_version < '3.9'
+  - numpy
+  - platformdirs>=2.2
+  - pytools>=2025.1.6
+  - typing-extensions>=4.6
+  - oclgrind-binary-distribution>=18.3 ; extra == 'oclgrind'
+  - pocl-binary-distribution>=1.2 ; extra == 'pocl'
+  - basedpyright ; extra == 'test'
+  - mako ; extra == 'test'
+  - pytest>=7 ; extra == 'test'
+  - ruff ; extra == 'test'
+  requires_python: '>=3.10,<4'
+- pypi: https://files.pythonhosted.org/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl
+  name: distro
+  version: 1.9.0
+  sha256: 7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2
+  requires_python: '>=3.6'
+- pypi: https://files.pythonhosted.org/packages/1e/f3/910ccbf07f55bc11cd81e59f812f313e72859510e086e4a6056a578fce4c/nbs_bl-0.4.0-py3-none-any.whl
+  name: nbs-bl
+  version: 0.4.0
+  sha256: 8b5aa96b7832172d0b0158ec1ef7f24d909adb3e96ef7cb84309d59d0ad79cdc
+  requires_dist:
+  - bluesky
+  - bluesky-live
+  - bluesky-queueserver
+  - databroker>=2.0.0b67
+  - ipython
+  - nbs-core>=0.2
+  - nslsii
+  - numpy
+  - numpydoc
+  - ophyd
+  - redis-json-dict
+  - tomli ; python_full_version < '3.11'
+  requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/30/b8/4b282462669194b7be3befbb88c0fef2f663b43bc6ae4b8c6aa377cd323c/xrt-2.0.0.tar.gz
+  name: xrt
+  version: 2.0.0
+  sha256: e0f7044327d8b0155bfb1d71c9a6487565433192d7b6e9b5187647878d6fdcfc
+  requires_dist:
+  - numpy>=1.8.0
+  - scipy>=0.17.0
+  - matplotlib>=2.0.0
+  - sphinx>=1.6.2
+  - sphinxcontrib-jquery
+  - distro
+  - colorama
+  - pyopencl
+  - pyopengl
+  - siphash24
+  - freetype-py
+  - pyqt5 ; extra == 'pyqt5'
+  - pyqtwebengine ; extra == 'pyqt5'
+  - qtpy ; extra == 'pyqt5'
+  - qtpynodeeditor ; extra == 'pyqt5'
+  - softioc ; extra == 'epics'
+  - pyepics ; extra == 'epics'
+  - phoebusgen ; extra == 'epics'
+  - pyqt5 ; extra == 'all'
+  - pyqtwebengine ; extra == 'all'
+  - qtpy ; extra == 'all'
+  - qtpynodeeditor ; extra == 'all'
+  - softioc ; extra == 'all'
+  - pyepics ; extra == 'all'
+  - phoebusgen ; extra == 'all'
+  requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/37/b1/c27e8aa2284ebec953c9cf7976cf6e9159c6f3cc8436ec770bf9a5cdea2c/nbs_viewer-0.3.4-py3-none-any.whl
   name: nbs-viewer
   version: 0.3.4
@@ -16332,22 +16411,6 @@ packages:
   - bluesky-tiled-plugins>=2.0.0b59
   - asteval
   - tomli>=2.0.0 ; python_full_version < '3.11'
-- pypi: https://files.pythonhosted.org/packages/3a/e6/4ad1dd469a8e5b4f5e1da7c22bc13d6de263a5a0031460363e89020d069a/nbs_sim-0.2.3-py3-none-any.whl
-  name: nbs-sim
-  version: 0.2.3
-  sha256: 5952efcccc8dfae85268d26385792e4bc955b052ca8b1f422dda31a6298070c0
-  requires_dist:
-  - caproto
-  - nbs-bl
-  - nbs-core
-  - numpy
-  - scipy
-  - black ; extra == 'dev'
-  - flake8 ; extra == 'dev'
-  - mypy ; extra == 'dev'
-  - pytest ; extra == 'dev'
-  - pytest-asyncio ; extra == 'dev'
-  requires_python: '>=3.8'
 - pypi: https://files.pythonhosted.org/packages/67/d8/8af47ecca80c365d5ffcdce6fae78ec71921052189c1486ba9dbac7a36f4/pvxslibs-1.3.2-cp312-cp312-manylinux2014_x86_64.whl
   name: pvxslibs
   version: 1.3.2
@@ -16365,6 +16428,18 @@ packages:
   - pytest>=6,!=7.0.0,!=7.0.1 ; extra == 'test'
   - pytest-cov>=3.0.0 ; extra == 'test'
   - pytest-qt ; extra == 'test'
+  requires_python: '>=3.7'
+- pypi: https://files.pythonhosted.org/packages/76/85/749bd22d1a68db7291c89e2ebca53f4306c3f205853cf31e9de279034c3c/sphinxcontrib_jquery-4.1-py2.py3-none-any.whl
+  name: sphinxcontrib-jquery
+  version: '4.1'
+  sha256: f936030d7d0147dd026a4f2b5a57343d233f1fc7b363f68b3d4f1cb0993878ae
+  requires_dist:
+  - sphinx>=1.8
+  requires_python: '>=2.7'
+- pypi: https://files.pythonhosted.org/packages/84/7c/48e568640d2391532d837a25cf03517d371ef0af50a7edf24b5830aab3b9/siphash24-1.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+  name: siphash24
+  version: '1.9'
+  sha256: 56c4c45c53cf0ce60585127ea15901bcb209fb24206c1bedbf69a4c2c60f72b7
   requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/97/d2/3cb0980a6a4a2581facc4d47b2e7d99912a1f7065407f007f27419e19979/qtconsole-5.7.0-py3-none-any.whl
   name: qtconsole
@@ -16385,6 +16460,24 @@ packages:
   - pytest-asyncio ; extra == 'test'
   - sphinx>=1.3 ; extra == 'doc'
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/9c/40/00d4c5774bdc7d061096cb3375422889095d893b1fe81dbe490f977eb1f7/nbs_sim-0.3.0-py3-none-any.whl
+  name: nbs-sim
+  version: 0.3.0
+  sha256: e9c30294ab6c80315bb86b9654f18d97c91b705ca2ce6797125940b471efbab9
+  requires_dist:
+  - caproto
+  - nbs-bl
+  - nbs-core
+  - numpy
+  - scipy
+  - p4p ; extra == 'camera'
+  - black ; extra == 'dev'
+  - flake8 ; extra == 'dev'
+  - mypy ; extra == 'dev'
+  - pytest ; extra == 'dev'
+  - pytest-asyncio ; extra == 'dev'
+  - xrt>=2.0 ; extra == 'xrt'
+  requires_python: '>=3.8'
 - pypi: https://files.pythonhosted.org/packages/a3/a7/805515fb4bbe6c203948c95af5b5d717bc2d73479af632104581323df973/nbs_livetable-0.1.2-py3-none-any.whl
   name: nbs-livetable
   version: 0.1.2
@@ -16402,6 +16495,11 @@ packages:
   requires_dist:
   - tomli ; python_full_version < '3.11'
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/b6/36/853cad240ec63e21a37a512ee19c896b655ce1772d803a3dd80fccfe63fe/freetype_py-2.5.1-py3-none-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+  name: freetype-py
+  version: 2.5.1
+  sha256: 289b443547e03a4f85302e3ac91376838e0d11636050166662a4f75e3087ed0b
+  requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/bb/11/417fbc5cd4230b6a511aa46988c9f69bc72b857feb9665392c88e858d86a/nbs_gui-0.1.5-py3-none-any.whl
   name: nbs-gui
   version: 0.1.5
@@ -16421,28 +16519,24 @@ packages:
   - tomli-w
   - tomli ; python_full_version < '3.11'
   requires_python: '>=3.8'
+- pypi: https://files.pythonhosted.org/packages/bb/45/32a4b57ff351213094a533067db1846494db9bba5f3348b75223b94f3d22/pytools-2026.1.1-py3-none-any.whl
+  name: pytools
+  version: 2026.1.1
+  sha256: 1f6d9a39c871b6dc761893373792f10b67886c83e38f2aa09b66e11f8c021436
+  requires_dist:
+  - platformdirs>=2.2
+  - siphash24>=1.6
+  - typing-extensions>=4.5
+  - numpy>=1.6 ; extra == 'numpy'
+  - basedpyright ; extra == 'test'
+  - optype ; extra == 'test'
+  - pytest ; extra == 'test'
+  - ruff ; extra == 'test'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/c7/18/c86eb8e0202e32dd3df50d43d7ff9854f8e0603945ff398974c1d91ac1ef/tomli_w-1.2.0-py3-none-any.whl
   name: tomli-w
   version: 1.2.0
   sha256: 188306098d013b691fcadc011abd66727d3c414c571bb01b1a174ba8c983cf90
-  requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/c8/0f/330d5438183bfe070751ae1a9408674cad1d49cddddc343a83c0864af33b/nbs_bl-0.3.3-py3-none-any.whl
-  name: nbs-bl
-  version: 0.3.3
-  sha256: 3785686754ed2500e3100d7dd23865a6d920b30de0bc828c7598aa5f05e8723e
-  requires_dist:
-  - bluesky
-  - bluesky-live
-  - bluesky-queueserver
-  - databroker>=2.0.0b67
-  - ipython
-  - nbs-core>=0.2
-  - nslsii
-  - numpy
-  - numpydoc
-  - ophyd
-  - redis-json-dict
-  - tomli ; python_full_version < '3.11'
   requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/de/8b/65dccc36873290e89c0d1d3c1121f161ff28c37201e0d008cfa664d606b5/bluesky_live-0.0.8-py3-none-any.whl
   name: bluesky-live
@@ -16456,3 +16550,7 @@ packages:
   - pandas
   - xarray
   requires_python: '>=3.6'
+- pypi: https://files.pythonhosted.org/packages/de/e4/1ba6f44e491c4eece978685230dde56b14d51a0365bc1b774ddaa94d14cd/pyopengl-3.1.10-py3-none-any.whl
+  name: pyopengl
+  version: 3.1.10
+  sha256: 794a943daced39300879e4e47bd94525280685f42dbb5a998d336cfff151d74f
